@@ -8,7 +8,7 @@
 
 # Install NVM
 echo "Installing NVM (Node Version Manager)..."
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
 
 # load environment NVM
 export NVM_DIR="$HOME/.nvm"
@@ -16,10 +16,10 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
 
 # Install Node.js
-echo "Installing Node.js v22.22.0 (LTS)..."
-nvm install 22.22.0
-nvm use 22.22.0
-nvm alias default 22.22.0
+echo "Installing Node.js v24.22.3 (LTS)..."
+nvm install 24.22.3
+nvm use 24.22.3
+nvm alias default 24.22.3
 
 echo "Verifying Node.js and npm installation..."
 node -v
